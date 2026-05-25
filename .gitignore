@@ -1,0 +1,6 @@
+# Ignore heavy GNS3 dynamic node runtimes, nvram, and virtual disks
+project-files/
+
+# Ignore local auto-saves and UI state backups
+*.gns3.bak
+.gns3/
